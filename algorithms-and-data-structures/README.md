@@ -1,8 +1,8 @@
 # Algorithms and data structures (Java)
 
 Classic algorithms and data structures in Java. Most projects pair a pen-and-paper exercise (worked
-in the README) with a program. They come from my second-year algorithms modules (CS210 and CS211),
-plus two short problems from a third-year module (CS310).
+in the README) with a program. They come from my second-year algorithms modules,
+plus two short problems from a third-year module.
 
 | Topic | Project | What it covers |
 |---|---|---|

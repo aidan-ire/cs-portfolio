@@ -89,10 +89,10 @@ and `grep` keeps the lines containing the argument.
 
 ```
 $ ./filefind script
-4	/home/student/cs240/practical2/script1
-4	/home/student/cs240/practical2/script2
-4	/home/student/cs240/practical2/scriptout
-4	/home/student/cs240/practical2/script3
+4	/home/student/os-labs/practical2/script1
+4	/home/student/os-labs/practical2/script2
+4	/home/student/os-labs/practical2/scriptout
+4	/home/student/os-labs/practical2/script3
 ```
 
 ## Problem 2: xword

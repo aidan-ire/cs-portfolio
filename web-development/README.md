@@ -1,7 +1,7 @@
 # Web development (HTML, CSS, JavaScript, Node.js)
 
 From static pages to a full-stack app. Frontends use plain HTML, CSS and JavaScript with no
-frameworks; backends use Express and SQLite. These come from my second-year web module (CS230).
+frameworks; backends use Express and SQLite. These come from my second-year web module.
 
 | Type | Project | What it covers |
 |---|---|---|

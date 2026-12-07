@@ -1,6 +1,6 @@
 # C++
 
-C++ from my third-year software development module (CS325).
+C++ from my third-year software development module.
 
 | Project | What it covers |
 |---|---|

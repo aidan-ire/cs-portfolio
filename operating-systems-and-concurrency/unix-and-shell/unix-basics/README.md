@@ -14,9 +14,9 @@ than the gedit editor, since the shell used had no desktop.
 |---|---|
 | `ls`, `ls -l` | listed the current directory; `-l` adds permissions, owner, size in bytes and modification date |
 | `pwd` | printed the full path of the current directory (`/home/student`) |
-| `cd ~`, `cd cs240`, `cd ..` | moved to the home directory, into a subdirectory, and up to the parent |
-| `mkdir CS240`, `mkdir temp`, `rmdir temp` | made two directories and removed the empty one |
-| `mv CS240 cs240` | renamed the directory (names are case sensitive, so these are different names) |
+| `cd ~`, `cd labs`, `cd ..` | moved to the home directory, into a subdirectory, and up to the parent |
+| `mkdir LABS`, `mkdir temp`, `rmdir temp` | made two directories and removed the empty one |
+| `mv LABS labs` | renamed the directory (names are case sensitive, so these are different names) |
 | `cat myfile` | printed the file to the terminal |
 | `cp myfile myfile2` | made a copy |
 | `cmp myfile myfile2` | after changing one character in the copy: `myfile myfile2 differ: char 8, line 1` |
@@ -39,7 +39,7 @@ one needs the desktop, so it was not repeated in the shell the rest of the journ
 
 ## Test yourself exercises
 
-Starting in a new directory `~/CS240`.
+Starting in a new directory `~/LABS`.
 
 **1. Create file1 to file4, each containing "This is file n".**
 

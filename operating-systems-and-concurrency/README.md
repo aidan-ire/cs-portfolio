@@ -1,7 +1,7 @@
 # Operating systems and concurrency (C, Java, shell)
 
 Systems programming on Linux: the shell, processes, inter-process communication, networking and
-classic synchronisation problems. These come from my second-year operating systems module (CS240).
+classic synchronisation problems. These come from my second-year operating systems module.
 
 | Topic | Project | What it covers |
 |---|---|---|

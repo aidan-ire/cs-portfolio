@@ -8,7 +8,7 @@ response is JSON.
 | `server.js` | the whole server: database setup and the five routes |
 | `database.db` | the SQLite database, holding three books |
 | `package.json`, `package-lock.json` | dependencies: `express` and `sqlite3` |
-| `Screenshots/` | each request being made from an API client, with the server running underneath |
+| `Screenshots/` | each request being made from an API client, with the response it got back |
 
 ## Run
 
