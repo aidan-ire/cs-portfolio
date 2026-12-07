@@ -1,5 +1,5 @@
 {
-  "name": "cs230-aidanhughes-24756221-assignment4",
+  "name": "book-management-api",
   "version": "1.0.0",
   "main": "server.js",
   "scripts": {
